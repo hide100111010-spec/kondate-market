@@ -1,0 +1,38 @@
+name: 福岡市場PDFの取得
+
+on:
+  schedule:
+    # 毎日 18:40 JST（09:40 UTC）。鮮魚の取引結果は17時ごろ公表される
+    - cron: "40 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fukuoka-market
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: pdftotext を入れる
+        run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+      - name: 最新PDFを取得して文字にする
+        run: python3 scripts/fetch_fukuoka.py
+      - name: 変わっていればコミット
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fukuoka
+          if git diff --cached --quiet; then
+            echo "変更なし"
+          else
+            git commit -m "福岡市場PDF取得 $(TZ=Asia/Tokyo date +%F)"
+            git pull --rebase -q
+            git push
+          fi
