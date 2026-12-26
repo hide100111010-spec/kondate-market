@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2026-12-26T01:51:20+09:00",
+  "fetchedAt": "2026-12-27T00:54:18+09:00",
   "listPage": "https://www.city.fukuoka.lg.jp/nosui/shijo/life/torihikikekkatounokouhyou_2.html",
   "files": {
     "SK_K": {
       "label": "青果 卸売数量及び金額等取引結果",
-      "url": "https://www.city.fukuoka.lg.jp/nosui/shijo/life/documents/SK_K_20261225132918.PDF",
-      "publishedAt": "2026-12-25T13:29:18+09:00",
-      "chars": 15919
+      "url": "https://www.city.fukuoka.lg.jp/nosui/shijo/life/documents/SK_K_20261226133712.PDF",
+      "publishedAt": "2026-12-26T13:37:12+09:00",
+      "chars": 15130
     },
     "SG_K": {
       "label": "鮮魚 卸売数量及び金額等取引結果",
-      "url": "https://www.city.fukuoka.lg.jp/nosui/shijo/life/documents/SG_K_20261225170051.PDF",
-      "publishedAt": "2026-12-25T17:00:51+09:00",
-      "chars": 12448
+      "url": "https://www.city.fukuoka.lg.jp/nosui/shijo/life/documents/SG_K_20261226170040.PDF",
+      "publishedAt": "2026-12-26T17:00:40+09:00",
+      "chars": 12800
     },
     "SN_K": {
       "label": "食肉 卸売数量及び金額等取引結果",
@@ -26,9 +26,9 @@
     },
     "SG_Y": {
       "label": "鮮魚 卸売予定数量",
-      "url": "https://www.city.fukuoka.lg.jp/nosui/shijo/life/documents/SG_Y_20261225170054.PDF",
-      "publishedAt": "2026-12-25T17:00:54+09:00",
-      "chars": 4382
+      "url": "https://www.city.fukuoka.lg.jp/nosui/shijo/life/documents/SG_Y_20261226170059.PDF",
+      "publishedAt": "2026-12-26T17:00:59+09:00",
+      "chars": 2222
     },
     "SN_Y": {
       "label": "食肉 卸売予定数量",
